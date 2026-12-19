@@ -1,8 +1,8 @@
 {
   "name": "365xperts-oda",
   "displayName": "365Xperts On-Demand Assistant",
-  "version": "1.2.0",
-  "description": "Work with your On-Demand Assistant data from Claude and Claude Duet: customers, projects and plans, assessment findings, sports club teams, money and schedules, and support requests. Look things up and make changes, limited to what your ODA role allows.",
+  "version": "1.2.1",
+  "description": "Use your 365Xperts On-Demand Assistant (ODA) from Claude: look up and update IT projects and sports club teams, dues, schedules and support requests, within your ODA role. Children's data is used only to run their club and is visible only to that club's staff, coaches and family.",
   "author": {
     "name": "365Xperts Corp",
     "url": "https://365xperts.com",
