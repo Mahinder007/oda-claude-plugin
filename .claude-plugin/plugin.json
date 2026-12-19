@@ -10,5 +10,6 @@
   },
   "homepage": "https://oda.365xperts.com",
   "license": "SEE LICENSE IN LICENSE",
-  "repository": "https://github.com/Mahinder007/oda-claude-plugin"
+  "repository": "https://github.com/Mahinder007/oda-claude-plugin",
+  "privacyPolicyUrl": "https://oda.365xperts.com/privacy.html"
 }

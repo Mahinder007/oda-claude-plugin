@@ -25,6 +25,10 @@ The plugin runs no scripts and installs no packages. It sends nothing anywhere e
 
 You need an On-Demand Assistant account from 365Xperts or a 365Xperts partner to sign in.
 
+## Privacy
+
+Privacy policy: https://oda.365xperts.com/privacy.html
+
 ## Support
 
 Questions and help: Info@365Xperts.com, 317-721-1150. 365Xperts Corp, Cedar Park, Texas.
