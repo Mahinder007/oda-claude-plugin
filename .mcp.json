@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oda": {
+      "type": "http",
+      "url": "https://oda.365xperts.com/mcp"
+    }
+  }
+}
