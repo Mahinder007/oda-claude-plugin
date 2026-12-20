@@ -2,11 +2,9 @@
 
 Ask Claude, Claude Duet, Cowork or Claude Code about your On-Demand Assistant (ODA) data, and have it make changes for you: your customers, migration projects and plans, assessment findings and readiness, your team, support requests, and for sports clubs, teams, rosters, dues, payments, expenses, court times, tournaments and coaches.
 
-## Use it
+## Examples
 
-1. In Claude, open Plugins and add "365Xperts On-Demand Assistant" from the directory.
-2. On the plugin's Connectors tab, select Connect. Sign in to the On-Demand Assistant the way you normally do, then select Approve.
-3. Ask things like "Which of my projects have overdue tasks?", "Mark the cutover task done", "Who is behind on dues in 12U Gold?" or "Record a $200 payment from the Diaz family". Claude Duet uses the same connection for briefs. Type /oda-brief for a summary across your customers.
+Ask things like "Which of my projects have overdue tasks?", "Mark the cutover task done", "Who is behind on dues in 12U Gold?" or "Record a 200 dollar payment from the Diaz family". Claude Duet uses the same connection for briefs, and /oda-brief gives a summary across your customers.
 
 ## What Claude can do in your name
 
@@ -32,7 +30,7 @@ Sports clubs that use ODA keep records about their players, who are often under 
 - Claude can look things up and make the changes your own ODA account could make, including deletes. It checks with you before deleting, billing or sending email.
 - Your role and customer access apply exactly as in the portal: Claude can't see or change anything you couldn't.
 - Requests go from Claude to https://oda.365xperts.com/mcp over HTTPS. Every lookup and change is recorded in ODA's audit log.
-- Disconnect at any time in ODA (account menu, then Claude connections) or in Claude. Being removed from ODA also ends the connection. Connections made with version 1.0 are read-only: disconnect and connect again to allow changes.
+- You can end the connection at any time from ODA or from Claude. Being removed from ODA also ends it.
 
 ## What this plugin contains
 
