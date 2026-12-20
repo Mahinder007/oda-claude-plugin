@@ -1,6 +1,6 @@
 # 365Xperts On-Demand Assistant for Claude
 
-Ask Claude, Claude Duet, Cowork or Claude Code about your On-Demand Assistant (ODA) data, and have it make changes for you: your customers, migration projects and plans, assessment findings and readiness, your team, support requests, and for sports clubs, teams, rosters, dues, payments, expenses, court times, tournaments and coaches.
+Ask Claude or Claude Duet about your On-Demand Assistant (ODA) data, and have it make changes for you: your customers, migration projects and plans, assessment findings and readiness, your team, support requests, and for sports clubs, teams, rosters, dues, payments, expenses, court times, tournaments and coaches.
 
 ## Examples
 
@@ -17,13 +17,13 @@ The ODA connector has 18 tools. 9 only read. The other 9 change things in ODA as
 
 What the connector can't do:
 
-- **Pay or move money.** Recording a payment or billing a fee plan only updates the club's books. No card or bank is charged, and no money moves. Charges happen only in the ODA portal, through a club's own Stripe account.
+- **Pay or move money.** Recording a payment or billing a fee plan only updates the club's books. No one is charged and no money moves. Charges happen only in the ODA portal, through the club's own payment provider.
 - **Change access.** It can't invite people, change anyone's role or remove access.
 - **Publish anything** outside ODA.
 
 ## Children's information
 
-Sports clubs that use ODA keep records about their players, who are often under 18. Children's information (name, birth year, team, jersey number, guardians' contact details, attendance, evaluations and the club's fees) is used only to run that child's club: teams, schedules, fees and communication with the family. Through this plugin, Claude sees it only for clubs where you are Team Owner, Club Manager or Viewer, the same as in the ODA portal. In ODA, it is visible only to that club's staff, the coaches of the child's teams and the child's own family. It is never sold, used for advertising or used to train AI. Health check-ins and the documents themselves (waivers, medical forms, background checks) are never available through this plugin; Claude can see only which required documents are missing or expired.
+Sports clubs that use ODA keep records about their players, who are often under 18. Children's information (name, birth year, team, jersey number, guardians' contact details, attendance, evaluations and the club's fees) is used only to manage that child's club: teams, schedules, fees and communication with the family. Through this plugin, Claude sees it only for clubs where you are Team Owner, Club Manager or Viewer, the same as in the ODA portal. In ODA, it is visible only to that club's staff, the coaches of the child's teams and the child's own family. It is never sold, used for advertising or used to train AI. Health check-ins and the documents themselves (waivers, medical forms, background checks) are never available through this plugin; Claude can see only which required documents are missing or expired.
 
 ## Access and data
 
@@ -34,7 +34,7 @@ Sports clubs that use ODA keep records about their players, who are often under 
 
 ## What this plugin contains
 
-- One remote connector to the On-Demand Assistant. It signs in through the ODA sign-in page; the plugin holds no secrets of its own.
+- One remote connector to the On-Demand Assistant. People sign in on the ODA sign-in page.
 - A skill that tells Claude which ODA tool to use for each kind of question and to check with you before deletes, billing and emails.
 - The /oda-brief command.
 

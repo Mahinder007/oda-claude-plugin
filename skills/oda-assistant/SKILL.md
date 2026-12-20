@@ -5,31 +5,31 @@ description: Work with the person's 365Xperts On-Demand Assistant (ODA) data. Us
 
 # Using the On-Demand Assistant (ODA)
 
-The ODA connector runs as the signed-in person. It shows and changes exactly what their ODA role allows in the portal, nothing more.
+The ODA connector acts as the signed-in person. It shows and changes exactly what their ODA role allows in the portal, nothing more.
 
 ## Finding things
 
-1. If you don't know the customer, call `oda_list_customers` and match the name the person used. If there is exactly one customer, use it without asking.
+1. If you don't know the customer, call oda_list_customers and match the name the person used. If there is exactly one customer, use it without asking.
 2. Then pick the tool:
-   - Projects, status, progress: `oda_get_projects`
-   - Tasks, phases, owners, due dates: `oda_get_project_plan` (add `project_id` from `oda_get_projects` for anything other than the main project)
-   - Scores, readiness, what's blocking a migration: `oda_get_findings` (start with `severity: "High"` for a quick view; filter by `module` when they name one)
-   - When scans ran: `oda_list_scans`
-   - Who is on the customer's team: `oda_get_people`
-   - Sports clubs: `oda_get_club` with `section` = `summary` first, then `money`, `roster`, `teams`, `courts`, `events`, `staff` or `development` as needed
-   - Support: `oda_list_support_requests`
-   - Their own role and access: `oda_whoami`
+   - Projects, status, progress: oda_get_projects
+   - Tasks, phases, owners, due dates: oda_get_project_plan (add the project id from oda_get_projects for anything other than the main project)
+   - Scores, readiness, what's blocking a migration: oda_get_findings (start with severity High for a quick view; filter by module when they name one)
+   - When scans ran: oda_list_scans
+   - Who is on the customer's team: oda_get_people
+   - Sports clubs: oda_get_club with section summary first, then money, roster, teams, courts, events, staff or development as needed
+   - Support: oda_list_support_requests
+   - Their own role and access: oda_whoami
 
 ## Making changes
 
-- Plans: `oda_update_plan_task` (status is one of Not started, In progress, Done, Blocked, Not needed), `oda_add_plan_task`, `oda_delete_plan_task`. Get task ids from `oda_get_project_plan` first.
-- Clubs: `oda_club_save` adds a record, or changes one when the record includes its `id` (the tool's description lists the fields for each kind). For a change, read the record with `oda_get_club` first and send all its fields back with your edits. `oda_club_delete` removes one. `oda_club_bill_fee_plan` bills a fee plan's team. `oda_club_send_links` emails coaches or families their page links.
-- Support: `oda_create_support_request` and `oda_reply_support_request`.
+- Plans: oda_update_plan_task (status is one of Not started, In progress, Done, Blocked, Not needed), oda_add_plan_task, oda_delete_plan_task. Get task ids from oda_get_project_plan first.
+- Clubs: oda_club_save adds a record, or changes one when the record includes its id (the tool's description lists the fields for each kind). For a change, read the record with oda_get_club first and send all its fields back with your edits. oda_club_delete removes one. oda_club_bill_fee_plan bills a fee plan's team. oda_club_send_links emails coaches or families their page links.
+- Support: oda_create_support_request and oda_reply_support_request.
 
 Before any change, find the exact record and say what you'll do in one line ("Record a 350 dollar payment from Gus Reyes on 14U Blue, dated today"). Make ordinary updates when the person has clearly asked for them. Get a clear yes first for anything that:
-- deletes something (`oda_delete_plan_task`, `oda_club_delete`): name what will be deleted and that it can't be undone;
-- moves money or bills families (ledger entries, `oda_club_bill_fee_plan`): state the amount, the player or team, and the date;
-- sends email (`oda_club_send_links`, support requests): say who receives it.
+- deletes something (oda_delete_plan_task, oda_club_delete): name what will be deleted and that it can't be undone;
+- moves money or bills families (ledger entries, oda_club_bill_fee_plan): state the amount, the player or team, and the date;
+- sends email (oda_club_send_links, support requests): say who receives it.
 
 When the person asks for several changes, list them all and confirm once. After changing something, read it back with the matching lookup tool and tell the person the result. Never repeat a change because a result looked unclear: check first.
 
@@ -44,4 +44,4 @@ When the person asks for several changes, list them all and confirm once. After 
 
 ## Briefs and check-ins (Claude Duet)
 
-For a daily brief, call `oda_list_customers`, then for each customer they work on: overdue or blocked plan tasks, new High or Critical findings since the last scan, and for clubs, late payments and events in the next 7 days. Keep it to a few lines per customer, and skip customers with nothing new. Briefs only report: don't change anything in ODA from a brief or a scheduled check-in unless the person asked for that exact change.
+For a daily brief, call oda_list_customers, then for each customer they work on: overdue or blocked plan tasks, new High or Critical findings since the last scan, and for clubs, late payments and events in the next 7 days. Keep it to a few lines per customer, and skip customers with nothing new. Briefs only report: don't change anything in ODA from a brief or a scheduled check-in unless the person asked for that exact change.
