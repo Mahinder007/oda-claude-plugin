@@ -4,8 +4,8 @@ Ask Claude, Claude Duet, Cowork or Claude Code about your On-Demand Assistant (O
 
 ## Use it
 
-1. In Claude, open Plugins and add "365Xperts On-Demand Assistant" from the directory. (Before it's listed, or for a private copy: choose Add, then Upload plugin, and pick this plugin's zip file.)
-2. On the plugin's Connectors tab, select Connect. Sign in to the On-Demand Assistant the way you normally do (Microsoft, Google, Outlook.com, or password and two-step), then select Approve.
+1. In Claude, open Plugins and add "365Xperts On-Demand Assistant" from the directory.
+2. On the plugin's Connectors tab, select Connect. Sign in to the On-Demand Assistant the way you normally do, then select Approve.
 3. Ask things like "Which of my projects have overdue tasks?", "Mark the cutover task done", "Who is behind on dues in 12U Gold?" or "Record a $200 payment from the Diaz family". Claude Duet uses the same connection for briefs. Type /oda-brief for a summary across your customers.
 
 ## What Claude can do in your name
@@ -32,15 +32,15 @@ Sports clubs that use ODA keep records about their players, who are often under 
 - Claude can look things up and make the changes your own ODA account could make, including deletes. It checks with you before deleting, billing or sending email.
 - Your role and customer access apply exactly as in the portal: Claude can't see or change anything you couldn't.
 - Requests go from Claude to https://oda.365xperts.com/mcp over HTTPS. Every lookup and change is recorded in ODA's audit log.
-- Disconnect at any time in ODA (account menu, then Claude connections) or in Claude. Changing your ODA password or being removed from ODA also ends the connection. Connections made with version 1.0 are read-only: disconnect and connect again to allow changes.
+- Disconnect at any time in ODA (account menu, then Claude connections) or in Claude. Being removed from ODA also ends the connection. Connections made with version 1.0 are read-only: disconnect and connect again to allow changes.
 
 ## What this plugin contains
 
-- `.mcp.json`: one remote connector, `https://oda.365xperts.com/mcp`. It signs in with OAuth; the plugin holds no keys or passwords.
-- `skills/oda-assistant/SKILL.md`: tells Claude which ODA tool to use for each kind of question and to check with you before deletes, billing and emails.
-- `commands/oda-brief.md`: the `/oda-brief` command.
+- One remote connector to the On-Demand Assistant. It signs in through the ODA sign-in page; the plugin holds no secrets of its own.
+- A skill that tells Claude which ODA tool to use for each kind of question and to check with you before deletes, billing and emails.
+- The /oda-brief command.
 
-The plugin runs no scripts and installs no packages. It sends nothing anywhere except to the ODA connector above, and only when you ask about your ODA data.
+The plugin sends nothing anywhere except to the ODA connector, and only when you ask about your ODA data.
 
 You need an On-Demand Assistant account from 365Xperts or a 365Xperts partner to sign in.
 
