@@ -1,19 +1,19 @@
 # 365Xperts On-Demand Assistant for Claude
 
-Ask Claude or Claude Duet about your On-Demand Assistant (ODA) data, and have it make changes for you: your customers, migration projects and plans, assessment findings and readiness, your team, support requests, and for sports clubs, teams, rosters, dues, payments, expenses, court times, tournaments and coaches.
+Ask Claude or Claude Duet about your On-Demand Assistant (ODA) data, and have it change things for you: your customers, migration projects and plans, assessment findings and readiness, your team, support requests, and for sports clubs, teams, rosters, dues, payments, expenses, court times, tournaments and coaches.
 
 ## Examples
 
-Ask things like "Which of my projects have overdue tasks?", "Mark the cutover task done", "Who is behind on dues in 12U Gold?" or "Record a 200 dollar payment from the Diaz family". Claude Duet uses the same connection for briefs, and /oda-brief gives a summary across your customers.
+Ask things like "Which of my projects have overdue tasks?", "Mark the cutover task done", "Who is behind on dues in 12U Gold?" or "Record a 200 dollar payment from the Diaz family". Claude Duet uses the same connection for briefs, and the ODA brief gives a summary across your customers.
 
 ## What Claude can do in your name
 
 The ODA connector has 18 tools. 9 only read. The other 9 change things in ODA as you, and only where your ODA role allows it:
 
-- **Change records:** add and update project plan tasks; add and update club teams, players, roster spots, fee plans, gyms, court bookings, tournaments and staff; record charges, payments, refunds, expenses and income in a club's books.
+- **Change records:** add and change project plan tasks; add and change club teams, players, roster spots, fee plans, gyms, court bookings, tournaments and staff; record charges, payments, refunds, expenses and income in a club's books.
 - **Delete:** delete a project plan task; delete a club team, player, roster spot, ledger entry, fee plan, gym, court booking, tournament or staff member. Deletes can't be undone.
 - **Bill:** bill a fee plan, which adds the plan's charges to each player's balance on that team.
-- **Send email:** email a coach their coach-page link, or email families their family-page links; open a support request with 365Xperts (emailed to the support team) and reply to support requests.
+- **Send email:** email a coach their coach-page link, or email families their family-page links; create a support request with 365Xperts (emailed to the support team) and reply to support requests.
 
 What the connector can't do:
 
@@ -27,7 +27,7 @@ Sports clubs that use ODA keep records about their players, who are often under 
 
 ## Access and data
 
-- Claude can look things up and make the changes your own ODA account could make, including deletes. It checks with you before deleting, billing or sending email.
+- Claude can look things up and change what your own ODA account could change, including deletes. It checks with you before deleting, billing or sending email.
 - Your role and customer access apply exactly as in the portal: Claude can't see or change anything you couldn't.
 - Requests go from Claude to https://oda.365xperts.com/mcp over HTTPS. Every lookup and change is recorded in ODA's audit log.
 - You can end the connection at any time from ODA or from Claude. Being removed from ODA also ends it.
@@ -36,7 +36,7 @@ Sports clubs that use ODA keep records about their players, who are often under 
 
 - One remote connector to the On-Demand Assistant. People sign in on the ODA sign-in page.
 - A skill that tells Claude which ODA tool to use for each kind of question and to check with you before deletes, billing and emails.
-- The /oda-brief command.
+- An ODA brief you can ask for by name.
 
 The plugin sends nothing anywhere except to the ODA connector, and only when you ask about your ODA data.
 
